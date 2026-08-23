@@ -1,0 +1,30 @@
+{
+  "name": "token-orchestrator",
+  "version": "1.0.0",
+  "description": "Automatic context-aware token optimization for Claude Code - 60-80% savings",
+  "main": "orchestrator.js",
+  "scripts": {
+    "metrics": "node scripts/generate-metrics.js",
+    "test": "jest",
+    "docs": "node scripts/generate-docs.js"
+  },
+  "keywords": [
+    "claude-code",
+    "token-optimization",
+    "cost-reduction",
+    "graft",
+    "rtk",
+    "caveman",
+    "ponytail",
+    "graphify"
+  ],
+  "author": "Marcus Capobiango",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marcuscapobiangomed-ai/token-orchestrator.git"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
